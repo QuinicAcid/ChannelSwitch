@@ -5,6 +5,7 @@
 ## Version: 1.0.7
 ## X-License: MIT
 ## X-Curse-Project-ID: 1785190
+## X-Wago-ID: YK9x4V6L
 ## IconTexture: Interface\GossipFrame\GossipGossipIcon
 
 ChannelSwitch.lua
