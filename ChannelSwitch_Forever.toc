@@ -6,6 +6,7 @@
 ## X-License: MIT
 ## X-Curse-Project-ID: 1785190
 ## X-Wago-ID: YK9x4V6L
+## X-WoWI-ID: 27330
 ## IconTexture: Interface\GossipFrame\GossipGossipIcon
 
 ChannelSwitch.lua
