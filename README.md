@@ -38,6 +38,10 @@ MIT. Made by Quinic.
 
 ### Changelog
 
+**1.0.8**
+
+Added the logo and screenshots, and set up automatic releases to CurseForge, Wago and WoWInterface. No changes in game.
+
 **1.0.7**
 
 Party and Raid now follow your own group, not an instance group the game put you in. Channel names are matched exactly, so a channel whose name only starts with another's is no longer mixed up with it. Tab now passes slash commands on to other addons that complete them, and with only one choice to cycle to, Tab now switches to it when you're not already there.
