@@ -1,8 +1,12 @@
+<img src="media/logo.png" alt="ChannelSwitch logo" width="160">
+
 # ChannelSwitch
 
 Switch chat channels with the Tab key. No mouse needed.
 
 Open the chat box and press **Tab**, and the channel changes. Press **Shift+Tab** to go backward. It works even when you've already started typing, and your text stays put.
+
+![Pressing Tab switches from Say to Guild to Yell](media/preview.png)
 
 ## Features
 
