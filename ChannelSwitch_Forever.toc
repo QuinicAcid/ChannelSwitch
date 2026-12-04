@@ -2,7 +2,7 @@
 ## Title: ChannelSwitch
 ## Notes: Press Tab in the chat box to switch chat channels and recent whisper targets. Shift+Tab goes backward.
 ## Author: QuinicAcid
-## Version: 1.0.8
+## Version: 1.0.9
 ## X-License: MIT
 ## X-Curse-Project-ID: 1785190
 ## X-Wago-ID: YK9x4V6L
