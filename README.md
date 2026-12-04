@@ -24,7 +24,7 @@ To change the order of the built-in channels, edit the `ORDER` list at the top o
 
 ## Compatibility
 
-Works in both WoW: Forever (Interface 16001) and retail World of Warcraft (Interface 120105, patch 12.1.5). The same download covers both; the game picks the right version on its own. Forever is new and its addon API is still changing, so please report anything that breaks after a patch.
+Works in both WoW: Forever (Interface 16001) and retail World of Warcraft (Interface 120107, patch 12.1.7). The same download covers both; the game picks the right version on its own. Forever is new and its addon API is still changing, so please report anything that breaks after a patch.
 
 ## Feedback
 
@@ -37,6 +37,10 @@ MIT. Made by Quinic.
 ---
 
 ### Changelog
+
+**1.0.9**
+
+Updated for retail patch 12.1.7. No other changes.
 
 **1.0.8**
 
